@@ -1,0 +1,17 @@
+``module load miniconda
+``
+``
+conda activate cellpose3
+``
+``
+python -m cellpose \
+  --image_path /vast/palmer/home.mccleary/ao637/NDPG/visiumHD/Images/TMA1-A.tif \
+  --pretrained_model /home/ao637/NDPG/Cellpose/Dermis_2 \
+  --chan 0 --chan2 0 \
+  --diameter 27 \
+  --batch_size 4 \
+  --no_norm \
+  --use_gpu \
+  --save_tif --save_png --no_npy \
+  --verbose
+``
